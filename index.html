@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Accessibilità WCAG 2.1 AA - Esercizi Pratici</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        .header {
+            text-align: center;
+            color: #fff;
+            margin-bottom: 3rem;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .header p {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.85;
+            font-style: italic;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 20px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-decoration: none;
+            color: #333;
+            display: block;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        .card-icon {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+
+        .card-title {
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            color: #667eea;
+        }
+
+        .card-description {
+            font-size: 1rem;
+            color: #666;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .card-button {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            border-radius: 50px;
+            font-weight: 600;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .card:hover .card-button {
+            transform: scale(1.05);
+        }
+
+        .info-box {
+            background: rgba(255,255,255,0.95);
+            border-radius: 15px;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        .info-box h2 {
+            color: #667eea;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .info-box p {
+            margin-bottom: 1rem;
+            color: #555;
+        }
+
+        .info-box ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .info-box li {
+            padding: 0.5rem 0;
+            color: #555;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .info-box li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            color: #fff;
+            margin-top: 3rem;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .header p {
+                font-size: 1.1rem;
+            }
+
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎯 Test Accessibilità WCAG 2.1 AA</h1>
+            <p>Esercizi Pratici per Team e Sviluppatori</p>
+            <p class="subtitle">Ogni landing page contiene esattamente 8 errori di accessibilità da individuare e correggere</p>
+        </div>
+
+        <div class="cards-grid">
+            <a href="landing1.html" class="card">
+                <span class="card-icon">💼</span>
+                <h2 class="card-title">Digital Wave</h2>
+                <p class="card-description">Agenzia di marketing digitale specializzata in sviluppo web, SEO e strategie digitali innovative.</p>
+                <span class="card-button">Inizia Test →</span>
+            </a>
+
+            <a href="landing2.html" class="card">
+                <span class="card-icon">🍝</span>
+                <h2 class="card-title">Trattoria Bella Vista</h2>
+                <p class="card-description">Ristorante italiano autentico con menu tradizionale, prenotazioni online e gallery fotografica.</p>
+                <span class="card-button">Inizia Test →</span>
+            </a>
+
+            <a href="landing3.html" class="card">
+                <span class="card-icon">🎓</span>
+                <h2 class="card-title">Master Digital Marketing</h2>
+                <p class="card-description">Corso online completo di formazione professionale con certificazione e materiali didattici.</p>
+                <span class="card-button">Inizia Test →</span>
+            </a>
+        </div>
+
+        <div class="info-box">
+            <h2>📋 Istruzioni per l'Esercizio</h2>
+            <p><strong>Obiettivo:</strong> Ogni landing page contiene esattamente 8 errori di accessibilità WCAG 2.1 livello AA che il team deve identificare e correggere.</p>
+
+            <h2 style="margin-top: 2rem;">🔍 Aree da Testare</h2>
+            <ul>
+                <li>Navigazione da tastiera (Tab, Enter, Escape, Frecce)</li>
+                <li>Contrasto colori (strumenti: WebAIM Contrast Checker)</li>
+                <li>Form e label associati</li>
+                <li>Testo alternativo per immagini</li>
+                <li>Struttura semantica heading (H1-H6)</li>
+                <li>Componenti interattivi (tabs, modal, slider)</li>
+                <li>Elementi multimediali (video, animazioni)</li>
+                <li>Focus visibile e gestione focus</li>
+            </ul>
+
+            <h2 style="margin-top: 2rem;">🛠️ Strumenti Consigliati</h2>
+            <ul>
+                <li>Screen reader (NVDA, JAWS, VoiceOver)</li>
+                <li>WAVE Browser Extension</li>
+                <li>axe DevTools</li>
+                <li>Lighthouse (Chrome DevTools)</li>
+                <li>Tastiera (test di navigazione completa)</li>
+            </ul>
+        </div>
+
+        <footer>
+            <p>© 2024 Test Accessibilità WCAG 2.1 AA - Materiale didattico per formazione</p>
+        </footer>
+    </div>
+</body>
+</html>
