@@ -112,7 +112,7 @@
             background: #FFF8DC;
         }
 
-        .about h1 {
+        .about h2 {
             font-size: 2.5rem;
             color: #8B4513;
             margin-bottom: 1.5rem;
@@ -131,7 +131,7 @@
             background: #fff;
         }
 
-        .menu h4 {
+        .menu h2 {
             font-size: 2.5rem;
             color: #8B4513;
             margin-bottom: 2rem;
@@ -148,8 +148,8 @@
 
         .tab-button {
             padding: 0.8rem 2rem;
-            background: #AAAAAA;
-            color: #F5F5F5;
+            background: #E0E0E0;
+            color: #333333;
             border: none;
             cursor: pointer;
             font-size: 1rem;
@@ -196,7 +196,7 @@
             margin-bottom: 1rem;
         }
 
-        .menu-item h5 {
+        .menu-item h3 {
             font-size: 1.3rem;
             color: #8B4513;
             margin-bottom: 0.5rem;
@@ -218,7 +218,7 @@
             background: #F5F5F5;
         }
 
-        .gallery h1 {
+        .gallery h2 {
             font-size: 2.5rem;
             color: #8B4513;
             margin-bottom: 2rem;
@@ -285,7 +285,7 @@
             overflow: hidden;
         }
 
-        .reviews h1 {
+        .reviews h2 {
             font-size: 2.5rem;
             color: #8B4513;
             margin-bottom: 2rem;
@@ -324,7 +324,7 @@
             background: #FFF8DC;
         }
 
-        .booking h1 {
+        .booking h2 {
             font-size: 2.5rem;
             color: #8B4513;
             margin-bottom: 2rem;
@@ -356,8 +356,8 @@
         .book-button {
             width: 100%;
             padding: 1rem;
-            background: #E63946;
-            color: #F4ACB7;
+            background: #C1121F;
+            color: #FFFFFF;
             border: none;
             border-radius: 5px;
             font-size: 1.2rem;
@@ -367,14 +367,14 @@
         }
 
         .book-button:hover {
-            background: #d62839;
+            background: #780000;
         }
 
         .contact-section {
             background: #fff;
         }
 
-        .contact-section h1 {
+        .contact-section h2 {
             font-size: 2.5rem;
             color: #8B4513;
             margin-bottom: 2rem;
@@ -405,7 +405,7 @@
 
         .hours-table td {
             padding: 0.5rem;
-            color: #AAAAAA;
+            color: #333333;
             background: #F5F5F5;
         }
 
@@ -445,6 +445,19 @@
             color: #FFD700;
             text-decoration: none;
             font-size: 1.5rem;
+        }
+
+        :focus {
+            outline: 3px solid #E63946;
+            outline-offset: 2px;
+        }
+
+        .booking-form label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #8B4513;
+            font-weight: bold;
+            text-align: left;
         }
 
         @media (max-width: 768px) {
@@ -493,12 +506,12 @@
     </section>
 
     <section class="section about">
-        <h1>Chi Siamo</h1>
+        <h2>Chi Siamo</h2>
         <p>Da oltre 35 anni la Trattoria Bella Vista è il punto di riferimento per chi cerca la vera cucina italiana. Utilizziamo solo ingredienti freschi e di stagione, selezionati con cura dai migliori produttori locali. Le nostre ricette sono tramandate di generazione in generazione, mantenendo viva la tradizione culinaria della nostra terra.</p>
     </section>
 
     <section class="section menu" id="menu">
-        <h4>Il Nostro Menu</h4>
+        <h2>Il Nostro Menu</h2>
         <div class="tabs">
             <button class="tab-button active" onclick="openTab(event, 'antipasti')">Antipasti</button>
             <button class="tab-button" onclick="openTab(event, 'primi')">Primi</button>
@@ -509,20 +522,20 @@
         <div id="antipasti" class="tab-content active">
             <div class="menu-grid">
                 <div class="menu-item">
-                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23DEB887' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='%238B4513' text-anchor='middle' dominant-baseline='middle'%3EBruschetta%3C/text%3E%3C/svg%3E" alt="">
-                    <h5>Bruschetta Classica</h5>
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23DEB887' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='%23222222' text-anchor='middle' dominant-baseline='middle'%3EBruschetta%3C/text%3E%3C/svg%3E" alt="">
+                    <h3>Bruschetta Classica</h3>
                     <p>Pane tostato con pomodorini freschi, basilico e olio EVO</p>
                     <span class="price">€ 6,50</span>
                 </div>
                 <div class="menu-item">
-                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23F5DEB3' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='%238B4513' text-anchor='middle' dominant-baseline='middle'%3EAffettati%3C/text%3E%3C/svg%3E" alt="">
-                    <h5>Tagliere di Salumi</h5>
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23F5DEB3' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='%23222222' text-anchor='middle' dominant-baseline='middle'%3EAffettati%3C/text%3E%3C/svg%3E" alt="">
+                    <h3>Tagliere di Salumi</h3>
                     <p>Selezione di salumi artigianali della tradizione</p>
                     <span class="price">€ 12,00</span>
                 </div>
                 <div class="menu-item">
-                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23FFE4B5' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='%238B4513' text-anchor='middle' dominant-baseline='middle'%3ECaprese%3C/text%3E%3C/svg%3E" alt="">
-                    <h5>Caprese di Bufala</h5>
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23FFE4B5' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='%23222222' text-anchor='middle' dominant-baseline='middle'%3ECaprese%3C/text%3E%3C/svg%3E" alt="">
+                    <h3>Caprese di Bufala</h3>
                     <p>Mozzarella di bufala DOP, pomodori e basilico</p>
                     <span class="price">€ 9,00</span>
                 </div>
@@ -532,20 +545,20 @@
         <div id="primi" class="tab-content">
             <div class="menu-grid">
                 <div class="menu-item">
-                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23FFD700' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='%238B4513' text-anchor='middle' dominant-baseline='middle'%3ECarbonara%3C/text%3E%3C/svg%3E" alt="">
-                    <h5>Carbonara Tradizionale</h5>
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23FFD700' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='%23222222' text-anchor='middle' dominant-baseline='middle'%3ECarbonara%3C/text%3E%3C/svg%3E" alt="">
+                    <h3>Carbonara Tradizionale</h3>
                     <p>Guanciale croccante, uova, pecorino romano</p>
                     <span class="price">€ 14,00</span>
                 </div>
                 <div class="menu-item">
-                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23FF6347' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='white' text-anchor='middle' dominant-baseline='middle'%3EAmatriciana%3C/text%3E%3C/svg%3E" alt="">
-                    <h5>Amatriciana</h5>
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23C1121F' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='white' text-anchor='middle' dominant-baseline='middle'%3EAmatriciana%3C/text%3E%3C/svg%3E" alt="">
+                    <h3>Amatriciana</h3>
                     <p>Guanciale, pomodoro San Marzano, pecorino</p>
                     <span class="price">€ 13,00</span>
                 </div>
                 <div class="menu-item">
                     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%2390EE90' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='%238B4513' text-anchor='middle' dominant-baseline='middle'%3ERisotto%3C/text%3E%3C/svg%3E" alt="">
-                    <h5>Risotto ai Funghi Porcini</h5>
+                    <h3>Risotto ai Funghi Porcini</h3>
                     <p>Riso Carnaroli, funghi porcini freschi, parmigiano</p>
                     <span class="price">€ 16,00</span>
                 </div>
@@ -556,19 +569,19 @@
             <div class="menu-grid">
                 <div class="menu-item">
                     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23CD853F' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='white' text-anchor='middle' dominant-baseline='middle'%3EOssobuco%3C/text%3E%3C/svg%3E" alt="">
-                    <h5>Ossobuco alla Milanese</h5>
+                    <h3>Ossobuco alla Milanese</h3>
                     <p>Stinco di vitello brasato, gremolata, risotto giallo</p>
                     <span class="price">€ 22,00</span>
                 </div>
                 <div class="menu-item">
                     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23A0522D' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='white' text-anchor='middle' dominant-baseline='middle'%3ETagliata%3C/text%3E%3C/svg%3E" alt="">
-                    <h5>Tagliata di Manzo</h5>
+                    <h3>Tagliata di Manzo</h3>
                     <p>Manzo irlandese, rucola, grana, aceto balsamico</p>
                     <span class="price">€ 20,00</span>
                 </div>
                 <div class="menu-item">
-                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23F0E68C' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='%238B4513' text-anchor='middle' dominant-baseline='middle'%3EBranzino%3C/text%3E%3C/svg%3E" alt="">
-                    <h5>Branzino al Forno</h5>
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23F0E68C' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='%23222222' text-anchor='middle' dominant-baseline='middle'%3EBranzino%3C/text%3E%3C/svg%3E" alt="">
+                    <h3>Branzino al Forno</h3>
                     <p>Branzino fresco, patate, olive taggiasche</p>
                     <span class="price">€ 18,00</span>
                 </div>
@@ -579,19 +592,19 @@
             <div class="menu-grid">
                 <div class="menu-item">
                     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23D2691E' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='white' text-anchor='middle' dominant-baseline='middle'%3ETiramisu%3C/text%3E%3C/svg%3E" alt="">
-                    <h5>Tiramisù della Nonna</h5>
+                    <h3>Tiramisù della Nonna</h3>
                     <p>Mascarpone, savoiardi, caffè espresso, cacao</p>
                     <span class="price">€ 7,00</span>
                 </div>
                 <div class="menu-item">
                     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23FFFACD' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='%238B4513' text-anchor='middle' dominant-baseline='middle'%3EPanna Cotta%3C/text%3E%3C/svg%3E" alt="">
-                    <h5>Panna Cotta</h5>
+                    <h3>Panna Cotta</h3>
                     <p>Panna cotta con coulis di frutti di bosco</p>
                     <span class="price">€ 6,50</span>
                 </div>
                 <div class="menu-item">
-                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23F4A460' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='white' text-anchor='middle' dominant-baseline='middle'%3ECannoli%3C/text%3E%3C/svg%3E" alt="">
-                    <h5>Cannoli Siciliani</h5>
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23F4A460' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='30' fill='%23222222' text-anchor='middle' dominant-baseline='middle'%3ECannoli%3C/text%3E%3C/svg%3E" alt="">
+                    <h3>Cannoli Siciliani</h3>
                     <p>Croccanti cannoli con ricotta di pecora</p>
                     <span class="price">€ 6,00</span>
                 </div>
@@ -600,36 +613,36 @@
     </section>
 
     <section class="section gallery" id="gallery">
-        <h1>La Nostra Atmosfera</h1>
+        <h2>La Nostra Atmosfera</h2>
         <div class="gallery-grid">
-            <div class="gallery-item" onclick="openLightbox('img1')">
-                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%238B4513' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='%23FFD700' text-anchor='middle' dominant-baseline='middle'%3ESala principale%3C/text%3E%3C/svg%3E" alt="">
+            <div class="gallery-item" tabindex="0" onclick="openLightbox('img1')" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox('img1'); }">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%238B4513' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='%23FFD700' text-anchor='middle' dominant-baseline='middle'%3ESala principale%3C/text%3E%3C/svg%3E" alt="Sala principale">
             </div>
-            <div class="gallery-item" onclick="openLightbox('img2')">
-                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23A0522D' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='%23FFD700' text-anchor='middle' dominant-baseline='middle'%3ETavoli esterni%3C/text%3E%3C/svg%3E" alt="">
+            <div class="gallery-item" tabindex="0" onclick="openLightbox('img2')" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox('img2'); }">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23A0522D' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='%23FFD700' text-anchor='middle' dominant-baseline='middle'%3ETavoli esterni%3C/text%3E%3C/svg%3E" alt="Tavoli esterni">
             </div>
-            <div class="gallery-item" onclick="openLightbox('img3')">
-                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23CD853F' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='%23FFD700' text-anchor='middle' dominant-baseline='middle'%3ECucina aperta%3C/text%3E%3C/svg%3E" alt="">
+            <div class="gallery-item" tabindex="0" onclick="openLightbox('img3')" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox('img3'); }">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23CD853F' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='%23222222' text-anchor='middle' dominant-baseline='middle'%3ECucina aperta%3C/text%3E%3C/svg%3E" alt="Cucina aperta">
             </div>
-            <div class="gallery-item" onclick="openLightbox('img4')">
-                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23DEB887' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='%238B4513' text-anchor='middle' dominant-baseline='middle'%3EBar vini%3C/text%3E%3C/svg%3E" alt="">
+            <div class="gallery-item" tabindex="0" onclick="openLightbox('img4')" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox('img4'); }">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23DEB887' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='%238B4513' text-anchor='middle' dominant-baseline='middle'%3EBar vini%3C/text%3E%3C/svg%3E" alt="Bar vini">
             </div>
-            <div class="gallery-item" onclick="openLightbox('img5')">
-                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23BC8F8F' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='white' text-anchor='middle' dominant-baseline='middle'%3ESala privata%3C/text%3E%3C/svg%3E" alt="">
+            <div class="gallery-item" tabindex="0" onclick="openLightbox('img5')" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox('img5'); }">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23BC8F8F' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='white' text-anchor='middle' dominant-baseline='middle'%3ESala privata%3C/text%3E%3C/svg%3E" alt="Sala privata">
             </div>
-            <div class="gallery-item" onclick="openLightbox('img6')">
-                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23D2691E' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='white' text-anchor='middle' dominant-baseline='middle'%3ETerrazza%3C/text%3E%3C/svg%3E" alt="">
+            <div class="gallery-item" tabindex="0" onclick="openLightbox('img6')" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openLightbox('img6'); }">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23D2691E' width='400' height='300'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='white' text-anchor='middle' dominant-baseline='middle'%3ETerrazza%3C/text%3E%3C/svg%3E" alt="Terrazza">
             </div>
         </div>
     </section>
 
     <div class="lightbox" id="lightbox" onclick="closeLightbox()">
-        <span class="lightbox-close">&times;</span>
-        <img id="lightbox-img" src="" alt="">
+        <button type="button" class="lightbox-close" aria-label="Chiudi galleria" style="background:none;border:none;" onclick="closeLightbox()">&times;</button>
+        <img id="lightbox-img" src="" alt="Galleria ingrandita">
     </div>
 
     <section class="section reviews">
-        <h1>Dicono di Noi</h1>
+        <h2>Dicono di Noi</h2>
         <div class="slider">
             <div class="review-slide active">
                 <p>"Cucina eccezionale, atmosfera familiare e personale gentilissimo. Il miglior ristorante italiano che abbia mai provato!"</p>
@@ -647,17 +660,20 @@
     </section>
 
     <section class="section booking" id="prenota">
-        <h1>Prenota il Tuo Tavolo</h1>
+        <h2>Prenota il Tuo Tavolo</h2>
         <form class="booking-form">
             <div class="form-group">
-                <input type="date" placeholder="Data" required>
+                <label for="prenota-data">Data</label>
+                <input type="date" id="prenota-data" placeholder="Data" required>
             </div>
             <div class="form-group">
-                <input type="time" placeholder="Orario" required>
+                <label for="prenota-orario">Orario</label>
+                <input type="time" id="prenota-orario" placeholder="Orario" required>
             </div>
             <div class="form-group">
-                <select required>
-                    <option value="">Numero persone</option>
+                <label for="prenota-persone">Numero persone</label>
+                <select id="prenota-persone" required>
+                    <option value="">Seleziona numero persone</option>
                     <option value="1">1 persona</option>
                     <option value="2">2 persone</option>
                     <option value="3">3 persone</option>
@@ -667,17 +683,19 @@
                 </select>
             </div>
             <div class="form-group">
-                <input type="text" placeholder="Nome e Cognome" required>
+                <label for="prenota-nome">Nome e Cognome</label>
+                <input type="text" id="prenota-nome" placeholder="Nome e Cognome" required>
             </div>
             <div class="form-group">
-                <input type="tel" placeholder="Telefono" required>
+                <label for="prenota-telefono">Telefono</label>
+                <input type="tel" id="prenota-telefono" placeholder="Telefono" required>
             </div>
             <button type="submit" class="book-button">Prenota Ora</button>
         </form>
     </section>
 
     <section class="section contact-section" id="contatti">
-        <h1>Dove Siamo</h1>
+        <h2>Dove Siamo</h2>
         <div class="contact-grid">
             <div class="contact-info">
                 <h3>Contatti</h3>
@@ -702,7 +720,7 @@
                 </table>
             </div>
             <div class="map-container">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.3314780780947!2d9.185924315428967!3d45.46623397910072!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786c6b8f9c2e7a7%3A0x7e0e4b7c9e0e7e0e!2sMilano%2C%20Italia!5e0!3m2!1sit!2sit!4v1234567890123"></iframe>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.3314780780947!2d9.185924315428967!3d45.46623397910072!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786c6b8f9c2e7a7%3A0x7e0e4b7c9e0e7e0e!2sMilano%2C%20Italia!5e0!3m2!1sit!2sit!4v1234567890123" title="Mappa Google Maps per la posizione del ristorante"></iframe>
             </div>
         </div>
     </section>
